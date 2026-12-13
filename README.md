@@ -14,8 +14,8 @@ This project uses `semantic-router` to intelligently decide which Gemini model s
 
 The routing is determined by semantic similarity, as defined in [`router.yaml`](./router.yaml). The router matches the user's query to the best route based on example utterances.
 
-- **[`gemini-3.1-pro-preview`](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/3-1-pro)**: For complex, multi-step tasks requiring deep reasoning, code generation, and analysis of large documents.
-- **[`gemini-3.7-flash`](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/3-7-flash)**: A balanced model for tasks that require a mix of speed, cost-efficiency, and strong reasoning capabilities.
+- **[`gemini-4-neon`](https://ai.google.dev/gemini-api/docs/models)**: For complex, multi-step tasks requiring deep reasoning, code generation, and analysis of large documents.
+- **[`gemini-3.8-flash`](https://ai.google.dev/gemini-api/docs/models)**: A balanced model for tasks that require a mix of speed, cost-efficiency, and strong reasoning capabilities.
 - **[`gemini-3.5-flash-lite`](https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/3-5-flash-lite)**: The fastest and most cost-effective model, optimized for high-volume, low-latency tasks like classification and data extraction.
 
 ## 🚀 Getting Started
@@ -142,7 +142,7 @@ To test the endpoint, first set the `SERVICE_URL` environment variable. The `cur
 
 Now you can use `curl` to test the different routing tiers.
 
-- **Test a complex query (routes to `gemini-3.1-pro-preview`):**
+- **Test a complex query (routes to `gemini-4-neon`):**
 
   ```sh
   curl -X POST "$SERVICE_URL/query" \
@@ -150,7 +150,7 @@ Now you can use `curl` to test the different routing tiers.
   -d '{"contents": [{"text": "Compare and contrast the philosophical implications of determinism and free will in the context of advanced artificial intelligence, citing relevant academic sources."}]}'
   ```
 
-- **Test a general-purpose query (routes to `gemini-3.7-flash`):**
+- **Test a general-purpose query (routes to `gemini-3.8-flash`):**
 
   ```sh
   curl -X POST "$SERVICE_URL/query" \
