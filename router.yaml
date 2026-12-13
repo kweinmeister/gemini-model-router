@@ -5,12 +5,12 @@ routes:
   function_schemas: null
   llm:
     class: GoogleLLM
-    model: gemini-3.1-pro-preview
+    model: gemini-4-neon
     module: main
   metadata:
     use_case: "Complex problem-solving and content creation"
     recommended_for: "In-depth analysis, comprehensive business plans, full-stack application development"
-  name: gemini-3.1-pro-preview
+  name: gemini-4-neon
   score_threshold: 0.0
   utterances:
   - Develop a comprehensive, multi-year business plan for a direct-to-consumer sustainable
