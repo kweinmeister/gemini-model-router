@@ -1,4 +1,4 @@
-fastapi[standard]==0.167.0
-google-genai==3.9.0
+fastapi[standard]==0.168.1
+google-genai==3.11.0
 python-dotenv==1.2.4
 semantic-router==0.1.12
